@@ -1,5 +1,5 @@
 #Arrays
-Source file:
+Source files:
 * entity/Array.py
 * entity/Function.py (length, arraycopy)
 
