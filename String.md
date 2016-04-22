@@ -4,7 +4,7 @@ Source files:
 * entity/Scalar.py (string scalar)
 * entity/Function.py (strcat)
 
-Supports _C_-style string:
+Supports _C_-like string:
 
 ```java
 char[] hello = "Hello!";
