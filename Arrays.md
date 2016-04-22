@@ -65,3 +65,17 @@ int[] a = new int[20];
 int[][] b = new int[10][5];
 arraycopy(b[0], 0, a, 0, length(b[0]));
 ```
+
+## Example
+```java
+void main() {
+  int size = 0;
+  read(size);
+  int[] arr = new int[size];
+  if (length(arr) == size) {
+    write("true");
+  } else {
+    write("false");
+  }
+}
+```
