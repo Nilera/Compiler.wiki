@@ -2,7 +2,7 @@
 
 `python3 Compiler.py -f elf32 -o <output file>`
 
-To build executable file for Linux 64-bit you need to install the follow:
+To build executable file for Linux 32-bit you need to install the follow:
 * `python3`
 * `antlr4`
 * `yasm`
