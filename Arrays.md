@@ -29,18 +29,17 @@ b[j][i] = b[i][j];
 To simplify the use of arrays, you can use the following functions: 
 
 ### length
-`int length(array)`
+`int length(type[] array)`
 
 Returns length of array.
 
 ```java
 int[][] a = new int[20][30];
-length(a); // 600
 length(a[0]); // 30
 ```
 
 ### arraycopy
-`void arraycopy(array[] src, int src_from, array[] dist, int dist_from, int length)`
+`void arraycopy(type[] src, int src_from, type[] dist, int dist_from, int length)`
 
 Copies part of one array to another.
 
