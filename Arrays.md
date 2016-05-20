@@ -25,8 +25,8 @@ b[i][j] = 4;
 b[j][i] = b[i][j];
 ```
 
-## How to return array?
-As mentions in [function](https://github.com/Nilera/Compiler/wiki/Function) section is forbidden to return array from function. But arrays are passed to function by reference! 
+## How to return an array?
+As mentions in [function](https://github.com/Nilera/Compiler/wiki/Function) section is forbidden to return array from function. But arrays are passed to a function by reference! 
 
 ```java
 int fun(int[] arr) {
@@ -48,7 +48,7 @@ To simplify the use of arrays, you can use the following functions:
 ### length
 `int length(type[] array)`
 
-Returns length of array.
+Returns the length of an array.
 
 ```java
 int[][] a = new int[20][30];
