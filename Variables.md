@@ -17,7 +17,7 @@ void main() {
 ```
 
 ## Local variables
-Also you can declare variable in function block:
+Also, you can declare variable in function block:
 
 ```java
 int a = 3;
