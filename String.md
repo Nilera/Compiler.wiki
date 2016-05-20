@@ -19,7 +19,7 @@ Cause string represented as char [array](https://github.com/Nilera/Compiler/Arra
 ### length
 `int length(char[] string)`
 
-Returns length of string.
+Returns the length of a string.
 
 ```java
 length("hello"); // 5
