@@ -7,5 +7,5 @@ Some pages you might find interesting here on the wiki:
 * [Linux 64-bit](https://github.com/Nilera/Compiler/wiki/Linux-64-bit)
 * [Windows 32-bit](https://github.com/Nilera/Compiler/wiki/Windows-32-bit)
 
-### How turn on [optimization](https://github.com/Nilera/Compiler/wiki/Optimization)?
+### How to turn on [optimization](https://github.com/Nilera/Compiler/wiki/Optimization)?
 &nbsp;Use [flag](https://github.com/Nilera/Compiler/wiki/Flags) `-O` with specify level.
