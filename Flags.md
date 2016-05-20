@@ -25,7 +25,7 @@ To specify output file, for example:
 ## Optimization (-O \<level\>)
 To optimize use flag `-O` with one of level:
 * 0 (default value) to disable optimization
-* 1 to use [constant folding and constant propagation](https://github.com/Nilera/Compiler/wiki/Optimization)
+* 1 to use [constant folding and constant propagation](https://github.com/Nilera/Compiler/wiki/Optimization#optimization-of-1st-level)
 
 For example:
 
